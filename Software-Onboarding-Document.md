@@ -21,4 +21,6 @@ I would strongly recommend doing the "Hello world" to "Github Flow" on a repo (r
 ## Docker
 
 * [Installation guide for docker engine](https://docs.docker.com/engine/install/)
-* []
+* [Installation guide for docker compose plugin](https://docs.docker.com/compose/install/linux/)
+
+We have a the beginnings of the telemetry server that is a dockerized set of services. You can use docker compose to run them. [Using docker compose](https://docs.docker.com/get-started/08_using_compose/) 
