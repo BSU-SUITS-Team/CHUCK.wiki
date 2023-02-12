@@ -1,0 +1,24 @@
+# The minimum to get started
+
+## Git
+
+### What is version control
+
+[Version control](https://en.wikipedia.org/wiki/Version_control) on wikipedia has a much larger and thorough description. For our uses it is a way that we can make sure we have known good states to go back to if we need to find the latest working build. It also means we can use github to track issues and bugs. Lastly, we can make it so that people don't push changes to the main branch and instead the only happens once another person checks that it will be a working build. 
+
+## How to get started 
+
+* [Installation guide](https://github.com/git-guides/install-git)
+* [Getting started guide](https://docs.github.com/en/get-started/quickstart)
+I would strongly recommend doing the "Hello world" to "Github Flow" on a repo (repository) you create for youself to get some practice. The section on "Contributing to projects" is what we will be doing for this project
+* Clone our repo
+
+## Unity
+
+* [Installation guide](https://unity.com/download)
+* Use Unity hub to find our unity project and install the version of unity we're using
+
+## Docker
+
+* [Installation guide for docker engine](https://docs.docker.com/engine/install/)
+* []
