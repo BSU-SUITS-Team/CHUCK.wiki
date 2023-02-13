@@ -11,7 +11,8 @@
 * [Installation guide](https://github.com/git-guides/install-git)
 * [Getting started guide](https://docs.github.com/en/get-started/quickstart)
 I would strongly recommend doing the "Hello world" to "Github Flow" on a repo (repository) you create for youself to get some practice. The section on "Contributing to projects" is what we will be doing for this project
-* Clone our repo
+* Fork our Repo
+* Clone uour fork of our repo
 
 ## Unity
 
