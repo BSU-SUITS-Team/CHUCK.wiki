@@ -24,4 +24,15 @@ I would strongly recommend doing the "Hello world" to "Github Flow" on a repo (r
 * [Installation guide for docker engine](https://docs.docker.com/engine/install/)
 * [Installation guide for docker compose plugin](https://docs.docker.com/compose/install/linux/)
 
-We have a the beginnings of the telemetry server that is a dockerized set of services. You can use docker compose to run them. [Using docker compose](https://docs.docker.com/get-started/08_using_compose/) 
+We have a the beginnings of the telemetry server that is a dockerized set of services. You can use docker compose to run them. [Using docker compose](https://docs.docker.com/get-started/08_using_compose/)
+
+## Putting it all together
+
+* Start Docker Services
+    * Navigate to `ARSIS-Telemetry-GroundControl` folder
+    * run `docker compose up` or `docker-compose up` depending on if you installed the docker compose plugin or stand alone script
+*  Start Unity Project 
+    * Use unity hub to find project folder 
+    * Launch project
+    * Click play button
+* Check that the docker services have output showing that the api is being polled
