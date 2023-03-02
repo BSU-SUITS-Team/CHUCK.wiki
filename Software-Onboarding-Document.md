@@ -29,7 +29,7 @@ We have a the beginnings of the telemetry server that is a dockerized set of ser
 ## Putting it all together
 
 * Start Docker Services
-    * Navigate to `ARSIS-Telemetry-GroundControl` folder
+    * Navigate to `ARSIS-Telemetry-GroundControl` folder in a terminal
     * run `docker compose up` or `docker-compose up` depending on if you installed the docker compose plugin or stand alone script
 *  Start Unity Project 
     * Use unity hub to find project folder 
