@@ -37,7 +37,9 @@ We have a the beginnings of the telemetry server that is a dockerized set of ser
     * Click play button
 * Check that the docker services have output showing that the api is being polled
 
-# Resources
+# Resources (work-in-progress)
+_Feel free to add anything useful_
+
 ## Unity:
 - Docs: https://docs.unity3d.com/2023.3/Documentation/Manual/index.html
 - Some tutorials:
