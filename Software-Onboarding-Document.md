@@ -12,12 +12,12 @@
 * [Getting started guide](https://docs.github.com/en/get-started/quickstart)
 I would strongly recommend doing the "Hello world" to "Github Flow" on a repo (repository) you create for youself to get some practice. The section on "Contributing to projects" is what we will be doing for this project
 * Fork our Repo
-* Clone uour fork of our repo
+* Clone your fork of our repo
 
 ## Unity
 
 * [Installation guide](https://unity.com/download)
-* Use Unity hub to find our unity project and install the version of unity we're using
+* Use Unity hub to find our unity project and install `Unity 2022.3.9f1 LTS`.
 
 ## Docker
 
@@ -36,3 +36,20 @@ We have a the beginnings of the telemetry server that is a dockerized set of ser
     * Launch project
     * Click play button
 * Check that the docker services have output showing that the api is being polled
+
+# Resources
+## Unity:
+- Docs: https://docs.unity3d.com/2023.3/Documentation/Manual/index.html
+- Some tutorials:
+  - Unity Resources: https://learn.unity.com/ 
+  - Youtube Channels: 
+    - https://www.youtube.com/@Brackeys 
+    - https://www.youtube.com/@SebastianLague 
+
+## SvelteKit:
+- Docs: https://kit.svelte.dev/docs/introduction
+- Tutorial: https://learn.svelte.dev/tutorial/welcome-to-svelte 
+
+## Python:
+- Python Docs: https://docs.python.org/3/
+- FastApi Docs: https://fastapi.tiangolo.com/learn/ 
