@@ -28,7 +28,11 @@ We have a the beginnings of the telemetry server that is a dockerized set of ser
 
 ## Code Editor
 
-Any code editor should work, but [VSCode](https://code.visualstudio.com/docs/?dv=win64user) is recommended for development
+Any code editor should work, including visual studio that unity installs. If you want a different editor [VSCode](https://code.visualstudio.com/docs/?dv=win64user) is relatively easy to use and integrate with unity,
+
+## NodeJS
+
+For frontend development, install [NodeJS 20.9.0](https://nodejs.org/en/)
 
 ## Putting it all together
 
