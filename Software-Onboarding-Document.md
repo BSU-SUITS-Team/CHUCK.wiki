@@ -26,6 +26,10 @@ I would strongly recommend doing the "Hello world" to "Github Flow" on a repo (r
 
 We have a the beginnings of the telemetry server that is a dockerized set of services. You can use docker compose to run them. [Using docker compose](https://docs.docker.com/get-started/08_using_compose/)
 
+## Code Editor
+
+Any code editor should work, but [VSCode](https://code.visualstudio.com/docs/?dv=win64user) is recommended for development
+
 ## Putting it all together
 
 * Start Docker Services
