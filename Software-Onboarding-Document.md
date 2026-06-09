@@ -45,6 +45,10 @@ For frontend development, install [NodeJS 20.9.0](https://nodejs.org/en/)
     * Click play button
 * Check that the docker services have output showing that the api is being polled
 
+## Build to the HoloLens 2 in Unity
+
+You can check the guide [here](https://github.com/BSU-SUITS-Team/CHUCK/wiki/Building-to-the-HoloLens-2-In-Unity) for more information on building to the HoloLens 2 from within Unity.
+
 # Resources (work-in-progress)
 _Feel free to add anything useful_
 
