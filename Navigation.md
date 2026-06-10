@@ -30,6 +30,6 @@ There is some tech debt that we did not get to address:
 
         b.	The ability to reset pins/positions in the LMCC (currently no way to reset positions once a session has started).
 
-3.	While the Orient North button is a “close enough” fix, we recommend a way to more accurately set a North point with accuracy (and not dependent on user input). Our team researched adding QR codes to the test site to capture positional data, but we ultimately scrapped this idea.
+3.	While the Orient North button is a “close enough” fix, we recommend a way to more accurately set a North point with accuracy (and not dependent on user input). Our team researched adding QR codes to the test site to capture positional data, but we ultimately scrapped this idea due to insufficient time and some technical issues with the HoloLens QR code detection system.
 
 
