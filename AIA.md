@@ -3,12 +3,12 @@ The Artificial Inelegance Assistant (AIA) is a virtual assistant that can open/c
 from the TSS to the user.
 
 ## Interaction
-To get information and perform actions, it has tools in `context.py` and `aia_events.py` that let it fetch data from the TSS and send standard web socket events to the MCP. These are the same web socket events that the website uses to open and close windows. If the MCP is disconnected from the headset, than neither of these (or the current arm bar) will be able to control the windows.
+To get information and perform actions, it has tools in `context.py` and `aia_events.py` that let it fetch data from the TSS and send standard WebSocket events to the MCP. These are the same WebSocket events that the website uses to open and close windows. If the MCP is disconnected from the headset, than neither of these (or the current arm bar) will be able to control the windows.
 
 ## Voice
-For voice interaction, there is a web socket event sent from the arm bar that toggles the laptop to start listening on the selected microphone. (For development, space on the laptop also works) This causes the agent to start recording, and when the recording is done, it uses whisper to transcribe the entire user request before relaying that to the model. 
+For voice interaction, there is a WebSocket event sent from the arm bar that toggles the laptop to start listening on the selected microphone. (For development, space on the laptop also works) This causes the agent to start recording, and when the recording is done, it uses whisper to transcribe the entire user request before relaying that to the model. 
 
-The size of the whisper model is a tradeoff here. The larger models have much better accuracy, especially with background noise and/or wind, or other non-ideal conditions. But some of them can also dramatically increase the latency as well.
+The size of the Whisper model is a trade-off here. The larger models have much better accuracy, especially with background noise and/or wind, or other non-ideal conditions. But some of them can also dramatically increase the latency as well.
 
 > Note: To get the audio to the laptop, we ended up using a wireless microphone connected to the laptop that had enough range to connect to it reliably from a good distance away.
 
