@@ -4,19 +4,19 @@ Before building: you’ll need to download several packages in the Visual Studio
 
 ### Workloads
 
-Game Development with Unity
-Desktop Development with C++
-Universal Windows Platform Development
-Game Development with C++
+- Game Development with Unity
+- Desktop Development with C++
+- Universal Windows Platform Development
+- Game Development with C++
 
 ### Individual Components
 
-MSVC v143 ARM64 Build Tools
-MSVC v143 x64/x86 Build Tools
-Windows 10 SDK 19041+
-Windows 11 SDK 22621
-C++ UWP tools
-.NET Framework 4.8 SDK
+- MSVC v143 ARM64 Build Tools
+- MSVC v143 x64/x86 Build Tools
+- Windows 10 SDK 19041+
+- Windows 11 SDK 22621
+- C++ UWP tools
+- .NET Framework 4.8 SDK
 
 ## Build Steps
 
