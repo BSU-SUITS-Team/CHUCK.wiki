@@ -1,0 +1,5 @@
+# Overview
+The main connection between Unity and the TSS is the tss connection manager. It gets data, parses it into Unity data structs and makes sure that it is easily accessible throughout the project. The main goal was to make the data as easy as possible to access. This data also includes cautions and warnings that are issued by the TSS. When one is detected, it is shown on the center of the UI (close to the center) for a few seconds and then it is minimized to the notifications try to get it out of the field of view and allow the user to focus on what needs to be done to resolve the error. The IP addresses for MCP and TSS can be set in the settings menu. 
+
+## Usage
+The format for both ip addresses is `{address}:{port}` no information about the protocol needs to be provided (no http:// or ws://).  
