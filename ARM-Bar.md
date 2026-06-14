@@ -53,3 +53,8 @@ Startup Reliability
 Earlier versions of the ARM Bar required manual intervention during startup. This issue has since been addressed through improvements to the startup process.
 
 Overheating issues
+
+Improvements in the future:
+ARM Bar Improvements 
+Hardware and Mechanical
+Material Upgrade - Thermoplastic Polyurethane (TPU) Flexible Filament
